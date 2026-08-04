@@ -5,6 +5,10 @@ Hi, I'm **Shrikant Mugati**, a Computer Science and Engineering student from Kar
 - 💻 **LeetCode:** https://leetcode.com/u/Shrikantmugati123/
 - 💼 **LinkedIn:** https://www.linkedin.com/in/shrikant-mugati-600b55281
 - 🐙 **GitHub:** https://github.com/shrikantmugati35-art
+- <hr>
+## 🏆 Coding Profiles
+
+[![LeetCode](https://img.shields.io/badge/LeetCode-Shrikantmugati123-orange?style=for-the-badge&logo=leetcode&logoColor=white)](https://leetcode.com/u/Shrikantmugati123/)
 
 ## 🌐 Socials:
 [![Instagram](https://img.shields.io/badge/Instagram-%23E4405F.svg?logo=Instagram&logoColor=white)](https://instagram.com/shri_kant_35) [![LinkedIn](https://img.shields.io/badge/LinkedIn-%230077B5.svg?logo=linkedin&logoColor=white)](https://linkedin.com/in/shrikant-mugati-600b55281) 
