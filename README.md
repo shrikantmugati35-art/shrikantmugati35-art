@@ -1,5 +1,5 @@
 
- <h2> Hi, I'm Shrikant Mugati</h2>
+ <h1> Hi, I'm Shrikant Mugati</h1>
 I'm Computer Science and Engineering student from Karnataka.<br><br>💻 Passionate about Software Development and Web Development.<br>🌱 Currently learning Data Structures & Algorithms (C++) and Full Stack Development.<br>🚀 I enjoy solving coding problems on LeetCode and building projects.<br>🎯 My goal is to become a Software Engineer and continuously improve my skills.  
 
 ## 🏆 Coding Profiles
@@ -18,7 +18,7 @@ I'm Computer Science and Engineering student from Karnataka.<br><br>💻 Passion
 ## 🌐 Connect With Me
 - 💼 **LinkedIn:** https://www.linkedin.com/in/shrikant-mugati-600b55281
 - 🐙 **GitHub:** https://github.com/shrikantmugati35-art
-- <p>&heart;</p>
+
 
 
 
