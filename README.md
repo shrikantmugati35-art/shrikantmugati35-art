@@ -1,6 +1,10 @@
 # 💫 About Me:
 Hi, I'm **Shrikant Mugati**, a Computer Science and Engineering student from Karnataka.<br><br>💻 Passionate about Software Development and Web Development.<br>🌱 Currently learning Data Structures & Algorithms (C++) and Full Stack Development.<br>🚀 I enjoy solving coding problems on LeetCode and building projects.<br><hr>🎯 My goal is to become a Software Engineer and continuously improve my skills.
+## 🌐 Connect With Me
 
+- 💻 **LeetCode:** https://leetcode.com/u/Shrikantmugati123/
+- 💼 **LinkedIn:** https://www.linkedin.com/in/shrikant-mugati-600b55281
+- 🐙 **GitHub:** https://github.com/shrikantmugati35-art
 
 ## 🌐 Socials:
 [![Instagram](https://img.shields.io/badge/Instagram-%23E4405F.svg?logo=Instagram&logoColor=white)](https://instagram.com/shri_kant_35) [![LinkedIn](https://img.shields.io/badge/LinkedIn-%230077B5.svg?logo=linkedin&logoColor=white)](https://linkedin.com/in/shrikant-mugati-600b55281) 
